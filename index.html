@@ -1,0 +1,23 @@
+<!doctype html>
+<html lang="fr">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+    <meta name="theme-color" content="#111713">
+    <title>Cursed Kizo</title>
+    <link rel="stylesheet" href="style.css">
+    <script type="module" src="game.js"></script>
+  </head>
+  <body>
+    <main>
+      <header><h1>Cursed Kizo</h1><p>Explorez le labyrinthe.</p></header>
+      <canvas id="game" aria-label="Labyrinthe isométrique"></canvas>
+      <nav class="controls" aria-label="Commandes de déplacement">
+        <button data-direction="n" aria-label="Aller vers le haut">↑</button>
+        <button data-direction="w" aria-label="Aller à gauche">←</button>
+        <button data-direction="s" aria-label="Aller vers le bas">↓</button>
+        <button data-direction="e" aria-label="Aller à droite">→</button>
+      </nav>
+    </main>
+  </body>
+</html>
